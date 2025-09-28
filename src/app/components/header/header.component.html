@@ -1,0 +1,19 @@
+<div class="simple-name">
+  <label>{{ currentDate | date : 'MMMM d, yyyy' }}</label>
+  <h2>Yummy Express | Foods & Drinks</h2>
+
+  <div class="p-inputgroup">
+    <input type="text" pInputText [(ngModel)]="value" placeholder="Search Here..." />
+  </div>
+
+  <div class="toggleSwitch">
+    <p-toggleswitch [(ngModel)]="checked" (click)="onToggleSwitch()"/>
+    <p-button icon="pi pi-shopping-cart" styleClass="ml-8 bg-white" />
+  </div>
+
+  <ul>
+    <li><a routerLink="/home">Home</a></li>
+    <li><a routerLink="/about">About</a></li>
+    <li><app-login></app-login></li>
+  </ul>
+</div>

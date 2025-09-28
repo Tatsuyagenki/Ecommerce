@@ -1,0 +1,87 @@
+<h2>Today's Availables Menu</h2>
+
+<div class="card">
+  <p-tabs value="0">
+    <p-tablist>
+      <p-tab *ngFor="let tab of tabs" [value]="tab.id">
+        <span>{{ tab.label }}</span>
+      </p-tab>
+    </p-tablist>
+    <p-tabpanels>
+
+      <!-- Burgers -->
+      <p-tabpanel value="0">
+        <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let burger of burgers"  >
+            <div class="border border-surface rounded-border m-2 p-4">
+              <img [src]="burger.image" />
+              <div class="mb-5 mt-2 text-2xl">{{ burger.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ burger.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
+      </p-tabpanel>
+
+      <!-- Fried Chickens -->
+      <p-tabpanel value="1">
+        <p-card>
+          <div class="border border-surface rounded-border m-2 p-4">
+            Fried Chicken cards
+          </div>
+        </p-card>
+      </p-tabpanel>
+
+      <!-- Potatos -->
+      <p-tabpanel value="2">
+        <p-card>
+          <div class="border border-surface rounded-border m-2 p-4">
+            Potatos cards
+          </div>
+        </p-card>
+      </p-tabpanel>
+
+      <!-- Toasts -->
+      <p-tabpanel value="3">
+        <p-card>
+          <div class="border border-surface rounded-border m-2 p-4">
+            Fried Rices cards
+          </div>
+        </p-card>
+      </p-tabpanel>
+
+      <!-- Pizzas -->
+      <p-tabpanel value="4">
+        <p-card>
+          <div class="border border-surface rounded-border m-2 p-4">
+            Pizzas cards
+          </div>
+        </p-card>
+      </p-tabpanel>
+
+       <!-- Drinks -->
+      <p-tabpanel value="5">
+        <p-card>
+          <div class="border border-surface rounded-border m-2 p-4">
+            Drinks cards
+          </div>
+        </p-card>
+      </p-tabpanel>
+    </p-tabpanels>
+  </p-tabs>
+</div>

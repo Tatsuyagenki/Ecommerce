@@ -1,0 +1,34 @@
+img {
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    height: auto;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+    margin-bottom: 20px;
+}
+
+p-card {
+    display: flex;
+    background-color: white;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    width: 34rem;
+    overflow: hidden;
+}
+
+p-card:hover {
+    box-shadow: 0 4px 8px rgba(235, 235, 8, 0.2);
+   
+}
+
+p-tabpanel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}

@@ -1,1 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
+@import "../node_modules/primeflex/primeflex.css";
+@import "../node_modules/primeicons/primeicons.css";
+
+
+/* Light theme */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+} 
+
+/* Dark theme */
+.dark-theme {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+}
+
+/* Apply theme colors */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
