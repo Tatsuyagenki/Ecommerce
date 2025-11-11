@@ -1,9 +1,10 @@
 <div class="card flex justify-content-center">
-  <p-button
-    (click)="showDialog()"
-    label="Login"
-    styleClass="bg-white"
-  ></p-button>
+    <p-avatar
+                icon="pi pi-user"
+                class="mr-2"
+                size="large"
+                (click)="showDialog()"
+            />
 
   <p-dialog
     header="SignIn Here"
@@ -56,7 +57,7 @@
       <label>Don't have any account?, <a href="#">SignUp</a></label>
     </div>
 
-    <div class="flex justify-content-center mt-5">
+    <div class="flex justify-content-center mt-2">
       <p>
         -------------------------------- OR With
         ------------------------------------

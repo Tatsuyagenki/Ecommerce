@@ -7,15 +7,15 @@
         <span>{{ tab.label }}</span>
       </p-tab>
     </p-tablist>
-    <p-tabpanels>
 
+    <p-tabpanels>
       <!-- Burgers -->
       <p-tabpanel value="0">
         <div class="grid grid-cols-3 gap-8">
-          <p-card *ngFor="let burger of burgers"  >
-            <div class="border border-surface rounded-border m-2 p-4">
+          <p-card *ngFor="let burger of burgers" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
               <img [src]="burger.image" />
-              <div class="mb-5 mt-2 text-2xl">{{ burger.name }}</div>
+              <div class="mb-3 mt-3 text-2xl">{{ burger.name }}</div>
               <div class="flex justify-content-between items-center">
                 <div class="mt-0 font-semibold text-2xl">
                   ${{ burger.price }}
@@ -23,11 +23,13 @@
                 <span>
                   <p-button
                     icon="pi pi-minus"
+                    (click)="removeFromCart(burger)"
                     severity="secondary"
                     [outlined]="true"
                   />
                   <p-button
                   icon="pi pi-plus"
+                  (click)="addToCart(burger)"
                   severity="secondary" 
                   class="ml-3"                 
                   />
@@ -40,47 +42,157 @@
 
       <!-- Fried Chickens -->
       <p-tabpanel value="1">
-        <p-card>
-          <div class="border border-surface rounded-border m-2 p-4">
-            Fried Chicken cards
-          </div>
-        </p-card>
+        <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let friedChicken of friedChickens" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
+              <img [src]="friedChicken.image" />
+              <div class="mb-3 mt-3 text-2xl">{{ friedChicken.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ friedChicken.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    (click)="removeFromCart(friedChicken)"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  (click)="addToCart(friedChicken)"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
       </p-tabpanel>
 
       <!-- Potatos -->
       <p-tabpanel value="2">
-        <p-card>
-          <div class="border border-surface rounded-border m-2 p-4">
-            Potatos cards
-          </div>
-        </p-card>
+        <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let potato of potatos" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
+              <img [src]="potato.image" />
+              <div class="mb-3 mt-3 text-2xl">{{ potato.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ potato.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    (click)="removeFromCart(potato)"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  (click)="addToCart(potato)"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
       </p-tabpanel>
 
       <!-- Toasts -->
       <p-tabpanel value="3">
-        <p-card>
-          <div class="border border-surface rounded-border m-2 p-4">
-            Fried Rices cards
-          </div>
-        </p-card>
+        <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let toast of toasts" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
+              <img [src]="toast.image" />
+              <div class="mb-3 mt-3 text-2xl">{{ toast.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ toast.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    (click)="removeFromCart(toast)"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  (click)="addToCart(toast)"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
       </p-tabpanel>
 
       <!-- Pizzas -->
       <p-tabpanel value="4">
-        <p-card>
-          <div class="border border-surface rounded-border m-2 p-4">
-            Pizzas cards
-          </div>
-        </p-card>
+       <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let pizza of pizzas" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
+              <img [src]="pizza.image" />
+              <div class="mb-3 mt-3 text-2xl">{{ pizza.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ pizza.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    (click)="removeFromCart(pizza)"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  (click)="addToCart(pizza)"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
       </p-tabpanel>
 
        <!-- Drinks -->
       <p-tabpanel value="5">
-        <p-card>
-          <div class="border border-surface rounded-border m-2 p-4">
-            Drinks cards
-          </div>
-        </p-card>
+        <div class="grid grid-cols-3 gap-8">
+          <p-card *ngFor="let drink of drinks" styleClass="m-3"  >
+            <div class="border border-surface rounded-border m-2 p-4 product-card">
+              <img [src]="drink.image" />
+              <div class="mb-3 mt-3 text-2xl">{{ drink.name }}</div>
+              <div class="flex justify-content-between items-center">
+                <div class="mt-0 font-semibold text-2xl">
+                  ${{ drink.price }}
+                </div>
+                <span>
+                  <p-button
+                    icon="pi pi-minus"
+                    (click)="removeFromCart(drink)"
+                    severity="secondary"
+                    [outlined]="true"
+                  />
+                  <p-button
+                  icon="pi pi-plus"
+                  (click)="addToCart(drink)"
+                  severity="secondary" 
+                  class="ml-3"                 
+                  />
+                </span>
+              </div>
+            </div>
+          </p-card>
+        </div>
       </p-tabpanel>
     </p-tabpanels>
   </p-tabs>

@@ -21,14 +21,26 @@ p-card {
     overflow: hidden;
 }
 
-p-card:hover {
-    box-shadow: 0 4px 8px rgba(235, 235, 8, 0.2);
-   
-}
-
 p-tabpanel {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
 }
+
+p-tabs p-tablist {
+    background-color: white
+}
+
+/* .product-card {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--bg-color);
+    border-radius: 12px;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+} */

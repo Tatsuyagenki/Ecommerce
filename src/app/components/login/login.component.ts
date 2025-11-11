@@ -5,11 +5,13 @@ import { InputTextModule } from 'primeng/inputtext';
 import { DialogModule } from 'primeng/dialog';
 import { IconFieldModule } from 'primeng/iconfield';
 import { InputIconModule } from 'primeng/inputicon';
+import { AvatarModule } from 'primeng/avatar';
+
 
 @Component({
   standalone: true,
   selector: 'app-login',
-  imports: [ButtonModule, DialogModule, InputTextModule, FormsModule, IconFieldModule, InputIconModule],
+  imports: [ButtonModule, DialogModule, InputTextModule, FormsModule, IconFieldModule, InputIconModule, AvatarModule],
   templateUrl: './login.component.html',
   styleUrl: './login.component.css',
 })

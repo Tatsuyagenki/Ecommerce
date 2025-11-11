@@ -1,14 +1,25 @@
 <div class="simple-name">
-  <label>{{ currentDate | date : 'MMMM d, yyyy' }}</label>
-  <h2>Yummy Express | Foods & Drinks</h2>
+  <label>{{ currentDate | date : "MMMM d, yyyy" }}</label>
+  <!-- <img src="assets/images/MacExpress_logo.png" /> -->
+  <h2>
+    Mac Express <br />
+    Foods & Drinks
+  </h2>
 
   <div class="p-inputgroup">
-    <input type="text" pInputText [(ngModel)]="value" placeholder="Search Here..." />
+    <input
+      type="text"
+      pInputText
+      [(ngModel)]="value"
+      placeholder="Search Here..."
+    />
   </div>
 
   <div class="toggleSwitch">
-    <p-toggleswitch [(ngModel)]="checked" (click)="onToggleSwitch()"/>
-    <p-button icon="pi pi-shopping-cart" styleClass="ml-8 bg-white" />
+    <p-toggleswitch [(ngModel)]="checked" (click)="onToggleSwitch()" />
+    <p-overlaybadge [value]="totalCount()" badgeSize="small" severity="danger">
+      <p-button icon="pi pi-shopping-cart" styleClass="ml-8 bg-white" (click)="sidebarToggle()"/>
+    </p-overlaybadge>
   </div>
 
   <ul>
@@ -17,3 +28,28 @@
     <li><app-login></app-login></li>
   </ul>
 </div>
+
+<p-sidebar [(visible)]="showSidebar" position="left" [modal]="true">
+  <h3>Your Order</h3>
+
+  <div *ngIf="cartItems().length === 0">
+    <p>No items in cart.</p>
+  </div>
+
+  <div *ngIf="cartItems().length > 0">
+    <div *ngFor="let item of cartItems()" class="p-2 border-bottom">
+      <div class="flex justify-content-between items-center">
+        <div>
+          <b>{{ item.name }}</b>
+          <p class="text-sm">{{ item.price | currency:'MMK' }}</p>
+        </div>
+        <img [src]="item.image" width="60" class="rounded-md" />
+      </div>
+    </div>
+
+    <hr />
+    <div class="text-right mt-2 font-bold">
+      Total: {{ totalPrice | currency:'MMK' }}
+    </div>
+  </div>
+</p-sidebar>

@@ -1,8 +1,9 @@
-import { Component } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { TabsModule } from 'primeng/tabs'
 import { CommonModule } from '@angular/common';
 import { CardModule } from 'primeng/card'
 import { ButtonModule } from 'primeng/button';
+import { MainService } from '../../service/main.service';
 
 
 @Component({
@@ -13,24 +14,37 @@ import { ButtonModule } from 'primeng/button';
   styleUrls: ['./home.component.css']
 })
   
-export class HomeComponent {
+export class HomeComponent implements OnInit {
 
-  public tabs = [
-    { id: '0', label: 'Burgers' },
-    { id: '1', label: 'Fried Chickens' },
-    { id: '2', label: 'Potatos' },
-    { id: '3', label: 'Toasts' },
-    { id: '4', label: 'Pizzas' },
-    { id: '5', label: 'Drinks' },
-  ]
+  public tabs: any[] = [];
+  public burgers: any[] = [];
+  public friedChickens: any[] = [];
+  public potatos: any[] = [];
+  public toasts: any[] = [];
+  public pizzas: any[] = [];
+  public drinks: any[] = [];
 
-  public burgers = [
-    { name: 'Beef Cheese Burger', image: 'assets/images/beef-cheese-burger.jpg', price: 8500 },
-    { name: 'Chicken Burger', image: 'assets/images/chicken-burger.jpg', price: 6500 },
-    { name: 'Fish Tuna Burger', image: 'assets/images/fish-tuna-burger.jpg', price: 10000 },
-    { name: 'Veggie Delight Burger', image: 'assets/images/veggie-burger.jpg', price: 6000 },
-    { name: 'Spicy Hot Burger', image: 'assets/images/spicy-hot-burger.jpg', price: 7000 },
-    { name: 'Double Cheese Burger', image: 'assets/images/double-cheese-burger.jpg', price: 9000 },
-  ];
+  #mainService = inject(MainService);
 
+  public addToCart(menu: any) {
+    this.#mainService.addItem(menu);
+  }
+
+  public removeFromCart(menu: any) { 
+    this.#mainService.removeItem(menu);
+  }
+  
+  initSubscribe() {
+    this.tabs = this.#mainService.getTabs();
+    this.burgers = this.#mainService.getBurgers();
+    this.friedChickens = this.#mainService.getFriedChicken();
+    this.potatos = this.#mainService.getPotatos();
+    this.toasts = this.#mainService.getToasts();
+    this.pizzas = this.#mainService.getPizzas();
+    this.drinks = this.#mainService.getDrinks();
+ }
+
+  ngOnInit(): void {
+    this.initSubscribe();
+  }
 }

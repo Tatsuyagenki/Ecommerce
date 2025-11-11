@@ -1,0 +1,13 @@
+img {
+    margin: 0px;
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    font-family: Arial, Helvetica, sans-serif;
+}
