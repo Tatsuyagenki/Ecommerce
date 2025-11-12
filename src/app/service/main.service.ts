@@ -98,24 +98,24 @@ export class MainService {
         price: 5000,
       },
       {
-        name: 'Mala Fried Chicken',
+        name: 'Cheese Fried Chicken',
         image: 'assets/images/fried-chickens/fries-chicken-isolated.jpg',
         price: 3800,
       },
       {
         name: 'Mala Fried Chicken',
         image: 'assets/images/fried-chickens/mala_fried_chicken.jpg',
-        price: 3800,
+        price: 5000,
       },
       {
         name: 'Mala Fried Chicken',
         image: 'assets/images/fried-chickens/fries-chicken-isolated.jpg',
-        price: 3800,
+        price: 5000,
       },
       {
-        name: 'Mala Fried Chicken',
+        name: 'Double Fried Chicken',
         image: 'assets/images/fried-chickens/mala_fried_chicken.jpg',
-        price: 3800,
+        price: 15800,
       },
     ];
   }
@@ -123,34 +123,34 @@ export class MainService {
   getPotatos() {
     return [
       {
-        name: 'Simple Fried',
+        name: 'French Fried',
         image: 'assets/images/potatos/french-fries.jpg',
         price: 3000,
       },
       {
         name: 'Cheese Potatos',
         image: 'assets/images/potatos/french-fries.jpg',
-        price: 3000,
+        price: 5000,
       },
       {
         name: 'Mala Potatos',
         image: 'assets/images/potatos/french-fries.jpg',
-        price: 3000,
+        price: 4000,
       },
       {
         name: 'Spicy Fried',
         image: 'assets/images/potatos/french-fries.jpg',
-        price: 3000,
+        price: 4000,
       },
       {
         name: 'Simple Fried',
         image: 'assets/images/potatos/french-fries.jpg',
-        price: 3000,
+        price: 5000,
       },
       {
         name: 'Korean Fried',
         image: 'assets/images/potatos/french-fries.jpg',
-        price: 3000,
+        price: 10000,
       },
     ];
   }
@@ -160,32 +160,32 @@ export class MainService {
       {
         name: 'Simple Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 4000,
       },
       {
         name: 'Spicy Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 5000,
       },
       {
         name: 'Pork Curry Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 9000,
       },
       {
         name: 'Meat Curry Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 10000,
       },
       {
         name: 'Butter Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 9000,
       },
       {
         name: 'Strawberry Toasts',
         image: 'assets/images/toasts/sandwish_tomatos_cheese.jpg',
-        price: 7000,
+        price: 9000,
       },
     ];
   }
@@ -195,32 +195,32 @@ export class MainService {
       {
         name: 'Simple Pizza',
         image: 'assets/images/pizzas/pizza.jpg',
-        price: 7000,
+        price: 9000,
       },
       {
-        name: 'Spicy Toasts',
+        name: 'Spicy Pizza',
         image: 'assets/images/pizzas/pizza.jpg',
         price: 7000,
       },
       {
-        name: 'Pork Curry Toasts',
+        name: 'Pork Curry Pizza',
         image: 'assets/images/pizzas/pizza.jpg',
-        price: 7000,
+        price: 18000,
       },
       {
-        name: 'Meat Curry Toasts',
+        name: 'Meat Curry Pizza',
         image: 'assets/images/pizzas/pizza.jpg',
-        price: 7000,
+        price: 30000,
       },
       {
-        name: 'Butter Toasts',
+        name: 'chicken pizza',
         image: 'assets/images/pizzas/pizza.jpg',
-        price: 7000,
+        price: 19000,
       },
       {
-        name: 'Strawberry Toasts',
+        name: 'Double Cheese Pizza',
         image: 'assets/images/pizzas/pizza.jpg',
-        price: 7000,
+        price: 22000,
       },
     ];
   }
@@ -233,29 +233,29 @@ export class MainService {
         price: 5000,
       },
       {
-        name: 'Orange Juice',
+        name: 'Strawberry Juice',
         image: 'assets/images/drinks/juice.jpg',
         price: 5000,
       },
       {
-        name: 'Orange Juice',
+        name: 'Lemon Juice',
         image: 'assets/images/drinks/juice.jpg',
         price: 5000,
       },
       {
-        name: 'Orange Juice',
+        name: 'Blueberry Juice',
         image: 'assets/images/drinks/juice.jpg',
-        price: 5000,
+        price: 8000,
       },
       {
-        name: 'Orange Juice',
+        name: 'Lychee Juice',
         image: 'assets/images/drinks/juice.jpg',
-        price: 5000,
+        price: 7000,
       },
       {
-        name: 'Orange Juice',
+        name: 'Kiwee Juice',
         image: 'assets/images/drinks/juice.jpg',
-        price: 5000,
+        price: 7000,
       },
     ];
   }
